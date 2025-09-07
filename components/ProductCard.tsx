@@ -1,7 +1,7 @@
 // components/ProductCard.tsx
 import React from 'react';
 import Link from 'next/link';
-import { Product } from '../../types/product'; // Import the Product type
+import { Product } from '../types/product'; // Import the Product type
 
 interface ProductCardProps {
   product: Product;

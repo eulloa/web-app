@@ -4,7 +4,7 @@ import Slider from 'react-slick';
 import 'slick-carousel/slick/slick.css';
 import 'slick-carousel/slick/slick-theme.css';
 import ProductCard from './ProductCard';
-import { Product } from '../../types/product'; // Import the Product type
+import { Product } from '../types/product'; // Import the Product type
 
 interface ProductSlideshowProps {
   products: Product[];
