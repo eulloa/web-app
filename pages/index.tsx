@@ -1,12 +1,11 @@
-// pages/index.tsx
 import React from 'react';
 import Hero from '../components/Hero';
 import ProductSlideshow from '../components/ProductSlideshow';
 import Layout from '../components/Layout';
-import { getProducts } from '../data/products'; // Import mock product data
+import { getProducts } from '../data/products';
 
 const Home: React.FC = () => {
-  const products = getProducts(); // Get product data
+  const products = getProducts();
 
   return (
     <Layout>
