@@ -1,4 +1,3 @@
-// components/Hero.tsx
 import React from 'react';
 import Image from 'next/image';
 
@@ -10,11 +9,10 @@ const Hero: React.FC = () => {
         <p className="text-lg text-gray-700 mb-8">
           Find the perfect products for your needs.
         </p>
-        <img
-          src="/img/placeholder.svg" // Replace with your hero image
+        <Image
+          src="/img/4.jpg"
           alt="Hero Image"
           className="rounded-lg shadow-md mx-auto w-full"
-          // style={{ maxWidth: '800px', width: '100%' }}
           sizes="100vw"
           style={{
             height: "auto",
